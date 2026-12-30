@@ -1,0 +1,19 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:customers
+  h2:
+    console:
+      enabled: true
+  jpa:
+    open-in-view: false
+  data:
+    rest:
+      base-path: /api
+  ai:
+    mcp:
+      server:
+        name: customer-service
+        protocol: STREAMABLE

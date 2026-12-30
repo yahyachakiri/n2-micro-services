@@ -1,0 +1,19 @@
+server:
+  port: 8888
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          # Routes dynamiques : /nom-du-service/** est créé pour chaque service inscrit dans Eureka
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+          globalcors:
+            cors-configurations:
+              "[/**]":
+                allowed-origins: http://localhost:4200
+                allowed-methods: "*"
+                allowed-headers: "*"

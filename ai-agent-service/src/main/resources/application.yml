@@ -1,0 +1,6 @@
+# Le reste de la configuration vient de config-service (dossier config-repo)
+spring:
+  application:
+    name: ai-agent-service
+  config:
+    import: configserver:http://localhost:9999

@@ -1,0 +1,19 @@
+server:
+  port: 8083
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:bills
+  h2:
+    console:
+      enabled: true
+  jpa:
+    open-in-view: false
+  mvc:
+    problemdetails:
+      enabled: true
+  ai:
+    mcp:
+      server:
+        name: billing-service
+        protocol: STREAMABLE
